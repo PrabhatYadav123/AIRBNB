@@ -1,0 +1,28 @@
+h1{
+    color: orange;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: lightgray;
+    width:'100%';
+    height: 100px;
+}
+
+main{
+    margin-top: 20px;
+   
+}
+
+a{
+    text-decoration: none;
+    cursor: pointer;
+    background-color: lightblue;
+    color: white;
+    font-size: 25px;
+    margin-left: 300px;
+    font-weight: 700;
+    padding: 10px;
+}
